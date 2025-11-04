@@ -1,0 +1,16 @@
+# Ignorar archivos del IDE (Ej. NetBeans, Eclipse, VS Code)
+*.log
+*.bak
+.vscode/
+.settings/
+nbproject/
+/dist/
+.classpath
+.project
+
+# Ignorar binarios y artefactos de compilación
+*.class
+*.jar
+*.war
+/bin/
+/target/
